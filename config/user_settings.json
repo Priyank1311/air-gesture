@@ -1,0 +1,36 @@
+{
+  "sensitivity": 2.86,
+  "smoothing": 0.19,
+  "click_threshold": 0.04,
+  "scroll_speed": 1.99,
+  "deadzone_margin": 0.06,
+  "active_region": {
+    "left": 0.12,
+    "top": 0.12,
+    "right": 0.88,
+    "bottom": 0.88
+  },
+  "camera_index": 0,
+  "resolution": {
+    "width": 640,
+    "height": 480
+  },
+  "fps_limit": 30,
+  "frame_skip": 2,
+  "cpu_saver_mode": false,
+  "sound_feedback": false,
+  "gesture_confidence": 0.65,
+  "gesture_stabilization_frames": 3,
+  "pinch_cooldown_ms": 350,
+  "double_click_window_ms": 450,
+  "drag_hold_ms": 400,
+  "hand_lost_timeout_s": 3.0,
+  "scroll_cooldown_ms": 80,
+  "velocity_damping": 0.85,
+  "idle_pause_enabled": true,
+  "idle_threshold": 0.008,
+  "motion_click_block_speed": 0.15,
+  "failsafe_corner_size": 8,
+  "ema_alpha_fast": 0.55,
+  "ema_alpha_slow": 0.18
+}
